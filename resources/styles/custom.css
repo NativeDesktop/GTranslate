@@ -20,3 +20,62 @@
 .AxqVh {
 	min-height: 400px;
 }
+
+#gtranslate-search {
+	--search-surface: var(--gm3-sys-color-surface, #fff);
+	--search-accent: var(--gm3-sys-color-primary, #0b57d0);
+	--search-outline: var(--gm3-sys-color-outline-variant, #dadce0);
+	position: fixed;
+	inset-inline-start: 16px;
+	inset-block-end: 16px;
+	z-index: 1000;
+	max-width: calc(100vw - 32px);
+	font: 500 14px/20px "Google Sans", Roboto, Arial, sans-serif;
+	color: var(--gm3-sys-color-on-surface, #202124);
+}
+
+#gtranslate-search .gtranslate-search-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+}
+
+#gtranslate-search button {
+	appearance: none;
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	box-sizing: border-box;
+	min-height: 36px;
+	padding: 0 12px;
+	border: 1px solid var(--search-outline);
+	border-radius: 999px;
+	background: var(--search-surface);
+	color: var(--search-accent);
+	font: inherit;
+	cursor: pointer;
+}
+
+#gtranslate-search button:hover {
+	background: color-mix(in srgb, var(--search-accent) 6%, var(--search-surface));
+}
+
+#gtranslate-search button:active {
+	background: color-mix(in srgb, var(--search-accent) 12%, var(--search-surface));
+}
+
+#gtranslate-search button:focus-visible {
+	outline: 2px solid var(--search-accent);
+	outline-offset: 2px;
+}
+
+#gtranslate-search .gtranslate-search-status {
+	margin-block-start: 6px;
+	padding: 5px 8px;
+	border-radius: 6px;
+	background: var(--search-surface);
+}
+
+#gtranslate-search .gtranslate-search-status:empty {
+	display: none;
+}
