@@ -5,7 +5,7 @@ This app is made by using nativefier, npm and ElectronJS
 
 If you want to know details about current release you can take a look at our [Change Log](./CHANGELOG.md)
 
-![Screenshot of a Google Translate desktop app](./resources/images/screenshot.jpg)
+![GTranslate on Windows with Google and Google Scholar search buttons](./resources/images/gtranslate-search.png)
 
 ## Build and run from a terminal
 
@@ -52,6 +52,8 @@ Select text in another application. Hold `Ctrl+Shift`, tap `C` twice within 650 
 ## Search from GTranslate
 
 The **Google** and **Google Scholar** buttons search the selected text or, when nothing is selected, the text in the source field. Results open in your default browser. The search buttons are available on Windows, macOS, and Linux.
+
+![Windows demo showing selected text translated with the hotkey, then searched in Google and Google Scholar](./resources/images/gtranslate-windows-demo.gif)
 
 ## Checks
 
